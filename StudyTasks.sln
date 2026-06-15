@@ -1,0 +1,25 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31912.275
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudyTasks.Api", "StudyTasks.Api\StudyTasks.Api.csproj", "{2A1A3A39-8D7F-4E5B-9E4C-9C1E2D1B7D10}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudyTasks.Tests", "StudyTasks.Tests\StudyTasks.Tests.csproj", "{BC2F1E3B-2F8A-4C28-9A20-413CEC053F40}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2A1A3A39-8D7F-4E5B-9E4C-9C1E2D1B7D10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A1A3A39-8D7F-4E5B-9E4C-9C1E2D1B7D10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A1A3A39-8D7F-4E5B-9E4C-9C1E2D1B7D10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC2F1E3B-2F8A-4C28-9A20-413CEC053F40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC2F1E3B-2F8A-4C28-9A20-413CEC053F40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC2F1E3B-2F8A-4C28-9A20-413CEC053F40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
